@@ -106,7 +106,6 @@ An interactive dashboard connected to the PostgreSQL database lets stakeholders 
 5. **Position express shipping as a convenience, not a revenue driver.** The spend difference is small, so bundle it into subscriber perks instead of promoting it for upselling.
 6. **Run a campaign for senior customers.** They contribute the least revenue, so a targeted offer could lift this group.
 
-> ⚠️ This is observational data, so findings show association, not proof of cause.
 
 ---
 
@@ -161,4 +160,3 @@ Hi, I'm **Anshul Patidar**, an aspiring Data Analyst passionate about turning da
 🔗 LinkedIn: [linkedin.com/in/anshulpatidar06](https://www.linkedin.com/in/anshulpatidar06/)
 🔗 GitHub: [github.com/Anshulpatidar06](https://github.com/Anshulpatidar06)
 
-⭐ If you found this project useful, feel free to star the repo!
