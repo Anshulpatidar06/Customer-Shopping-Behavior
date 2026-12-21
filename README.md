@@ -3,7 +3,9 @@
 
 An end-to-end data analytics project that turns 3,900 raw retail customer transactions into clear business insights and recommendations. It covers the full analyst workflow: data cleaning in Python, business analysis in SQL, an interactive Power BI dashboard, and a final report and presentation.
 
-![Dashboard Preview](images/dashboard.png)
+![Dashboard Preview]
+<img width="1351" height="732" alt="image" src="https://github.com/user-attachments/assets/01e1c1f2-4302-41f0-9608-9505b66d81ce" />
+
 
 
 ---
@@ -34,7 +36,7 @@ A retail business wants to understand **who its customers are, what drives their
 
 | Detail | Value |
 |---|---|
-| File | `customer_shopping_behavior.csv` |
+| File | `https://github.com/Anshulpatidar06/Customer-Shopping-Behavior/blob/main/Data/Raw/customer_shopping_behavior.csv` |
 | Rows / Columns | 3,900 / 18 |
 | Total revenue | $233,081 |
 | Includes | demographics, item and category, purchase amount (USD), location, size, color, season, review rating, subscription status, shipping type, discount usage, previous purchases, payment method, purchase frequency |
@@ -56,7 +58,7 @@ A retail business wants to understand **who its customers are, what drives their
 
 ## 🗄️ Step 2: SQL Analysis (PostgreSQL)
 
-Ten business questions were answered using aggregations, `CASE` statements, CTEs, subqueries and window functions (`ROW_NUMBER() OVER (PARTITION BY ...)`). All queries are in [`customer_behavior_sql_queries.sql`](customer_behavior_sql_queries.sql).
+Ten business questions were answered using aggregations, `CASE` statements, CTEs, subqueries and window functions (`ROW_NUMBER() OVER (PARTITION BY ...)`). All queries are in [`customer_behavior_sql_queries.sql`](https://github.com/Anshulpatidar06/Customer-Shopping-Behavior/blob/main/SQL/SQL%20Analysis.sql).
 
 | # | Business Question | Result |
 |---|---|---|
@@ -77,7 +79,7 @@ Ten business questions were answered using aggregations, `CASE` statements, CTEs
 
 An interactive dashboard connected to the PostgreSQL database lets stakeholders filter by category, age group, location, gender and subscription status.
 
-📁 File: `customer_behavior_dashboard.pbix`
+📁 File: `https://github.com/Anshulpatidar06/Customer-Shopping-Behavior/blob/main/DashBoard/customer_behavior_dashboard.pbix`
 
 ---
 
@@ -155,15 +157,11 @@ An interactive dashboard connected to the PostgreSQL database lets stakeholders 
 
 ---
 
-## 📜 License
-
-MIT: feel free to fork and learn from it.
-
 ## 👨‍💻 About the Author
 
 Hi, I'm **Anshul Patidar**, an aspiring Data Analyst passionate about turning data into business decisions with Python, SQL and Power BI.
 
-🔗 LinkedIn: [your-profile-link]
-🔗 GitHub: [your-github-link]
+🔗 LinkedIn: [https://www.linkedin.com/in/anshulpatidar06/]
+🔗 GitHub: [https://github.com/Anshulpatidar06]
 
 ⭐ If you found this project useful, feel free to star the repo!
