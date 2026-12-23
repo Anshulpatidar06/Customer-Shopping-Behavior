@@ -3,7 +3,8 @@
 
 An end-to-end data analytics project that turns 3,900 raw retail customer transactions into clear business insights and recommendations. It covers the full analyst workflow: data cleaning in Python, business analysis in SQL, an interactive Power BI dashboard, and a final report and presentation.
 
-<img width="1351" height="732" alt="image" src="https://github.com/user-attachments/assets/01e1c1f2-4302-41f0-9608-9505b66d81ce" />
+<img width="1283" height="722" alt="Screenshot 2026-12-22 203046" src="https://github.com/user-attachments/assets/d53edb26-4c3e-46d4-84d0-03f17ebef9d0" />
+
 
 
 
